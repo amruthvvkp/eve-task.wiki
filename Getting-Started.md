@@ -1,5 +1,3 @@
-# Getting Started
-
 Read this guide to get started on the development of this project.
 
 ### Supported Environments

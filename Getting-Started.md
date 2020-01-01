@@ -1,7 +1,7 @@
 Read this guide to get started on the development of this project.
 
 ## Targeted Devices for Prod Deployment
-* Android - (Android 9-Pie, ANdroid 10-Q)
+* Android - (Android 9-Pie, Android 10-Q)
 * iOS - (versions yet to decide)
 
 ## Supported Environments

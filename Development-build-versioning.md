@@ -1,4 +1,4 @@
-We follow SemVer - Semantic Versioning Specification in versioning our builds.
+We follow _SemVer _- Semantic Versioning Specification in versioning our builds.
 
 A version is typically labelled as - **MAJOR.MINOR.PATCH**
 

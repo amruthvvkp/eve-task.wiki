@@ -1,5 +1,9 @@
 Read this guide to get started on the development of this project.
 
+### Targeted Devices for Prod Deployment
+* Android - (versions yet to decide)
+* iOS - (versions yet to decide)
+
 ### Supported Environments
 * Windows 7, Windows 10.
 
